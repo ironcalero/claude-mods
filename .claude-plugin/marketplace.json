@@ -1,0 +1,21 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "ironcalero" },
+  "plugins": [
+    {
+      "name": "contador-gasto",
+      "source": "./plugins/contador-gasto",
+      "description": "Muestra siempre encima del prompt los tokens y el coste en € de la sesión, en tiempo real, con historial por sesión"
+    },
+    {
+      "name": "mejorar-prompt",
+      "source": "./plugins/mejorar-prompt",
+      "description": "Botón encima del prompt que reescribe tu borrador como un prompt claro y estructurado"
+    },
+    {
+      "name": "model-hint",
+      "source": "./plugins/model-hint",
+      "description": "Sugiere qué modelo (Haiku, Sonnet u Opus) y qué nivel de esfuerzo conviene según lo que escribes"
+    }
+  ]
+}

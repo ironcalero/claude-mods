@@ -1,0 +1,6 @@
+{
+  "name": "mejorar-prompt",
+  "version": "0.1.0",
+  "description": "Botón encima del prompt que reescribe tu borrador como un prompt claro y estructurado",
+  "types": "./types/index.d.ts"
+}

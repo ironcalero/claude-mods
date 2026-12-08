@@ -1,0 +1,6 @@
+{
+  "name": "contador-gasto",
+  "version": "0.3.0",
+  "description": "Muestra siempre encima del prompt los tokens y el coste en € de la sesión, con historial por sesión",
+  "types": "./types/index.d.ts"
+}

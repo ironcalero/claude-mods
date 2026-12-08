@@ -1,0 +1,1 @@
+{ "name": "model-hint", "version": "0.3.0", "description": "Sugiere bajo el prompt qué modelo conviene (Haiku, Sonnet u Opus) y el nivel de esfuerzo según lo que escribes", "types": "./types/index.d.ts" }
